@@ -1,0 +1,8 @@
+# Private credentials
+secrets.h
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
